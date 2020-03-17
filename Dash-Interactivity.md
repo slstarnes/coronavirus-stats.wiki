@@ -1,0 +1,1 @@
+I started the process to add some interactivity (and this is important foundation if we want to add more capability). Specifically I started to add a "country picker" (drop down list to drive the displayed countries), but ran into issues. This should be very easy. And it was easy to get added, but i ran into sync/refresh issues. Need to figure this out. 
